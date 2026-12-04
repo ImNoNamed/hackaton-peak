@@ -106,9 +106,12 @@ subir su pdf con el cronograma (pueden ser varios pdfs de varias clases)
 dar tus datos de cuatnas notas en cada materia tienes que dias puedes o no estudiar
 
 ## Capturas
-<!-- Suban las imágenes a capturas/ y enlácenlas desde aquí con rutas relativas, por ejemplo ![App en ejecución](capturas/demo.png). Usen datos de prueba. -->
-<!-- LLENAR -->
-
+https://github.com/ImNoNamed/hackaton-peak/blob/main/capturas/Captura%20de%20pantalla%202026-12-04%20173520.png
+https://github.com/ImNoNamed/hackaton-peak/blob/main/capturas/Captura%20de%20pantalla%202026-12-04%20173532.png
+https://github.com/ImNoNamed/hackaton-peak/blob/main/capturas/Captura%20de%20pantalla%202026-12-04%20173539.png
+https://github.com/ImNoNamed/hackaton-peak/blob/main/capturas/Captura%20de%20pantalla%202026-12-04%20173546.png
+https://github.com/ImNoNamed/hackaton-peak/blob/main/capturas/Captura%20de%20pantalla%202026-12-04%20173552.png
+https://github.com/ImNoNamed/hackaton-peak/blob/main/capturas/Captura%20de%20pantalla%202026-12-04%20173557.png
+https://github.com/ImNoNamed/hackaton-peak/blob/main/capturas/Cronograma-ADA%20II.pdf
 ## Siguiente paso
-<!-- Escriban una mejora concreta que harían después del evento. -->
-<!-- LLENAR -->
+añadir una gui que sirva fuera de partyrock y que se pueda llevar en movil para mayor facilidad para los estudiantes que se pueda editar sin necesidad de tantos cuadros de texto y que reciba otro tipo de archivos como excel y word para que no se tenga que convertir en pdf.
